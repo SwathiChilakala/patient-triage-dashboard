@@ -1,0 +1,34 @@
+{
+  "chest pain": {
+    "code": "CONFIGURE",
+    "description": "Chest pain — connect this entry to the approved ICD-10 reference used by the institution."
+  },
+  "difficulty breathing": {
+    "code": "CONFIGURE",
+    "description": "Difficulty breathing — connect this entry to the approved ICD-10 reference."
+  },
+  "shortness of breath": {
+    "code": "CONFIGURE",
+    "description": "Shortness of breath — connect this entry to the approved ICD-10 reference."
+  },
+  "fever": {
+    "code": "CONFIGURE",
+    "description": "Fever — connect this entry to the approved ICD-10 reference."
+  },
+  "headache": {
+    "code": "CONFIGURE",
+    "description": "Headache — connect this entry to the approved ICD-10 reference."
+  },
+  "dizziness": {
+    "code": "CONFIGURE",
+    "description": "Dizziness — connect this entry to the approved ICD-10 reference."
+  },
+  "vomiting": {
+    "code": "CONFIGURE",
+    "description": "Vomiting — connect this entry to the approved ICD-10 reference."
+  },
+  "abdominal pain": {
+    "code": "CONFIGURE",
+    "description": "Abdominal pain — connect this entry to the approved ICD-10 reference."
+  }
+}
